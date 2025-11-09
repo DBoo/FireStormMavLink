@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/components/BatteryStatus.qml</file>
+        <file>qml/components/VehicleStatus.qml</file>
+        <file>qml/components/MainHeader.qml</file>
+        <file>qml/components/MainMenuButton.qml</file>
+        <file>qml/components/PX4Config.qml</file>
+        <file>qml/components/ServerDialog.qml</file>
+        <file>qml/components/DialogActionButton.qml</file>
+        <file>qml/components/MapToolButton.qml</file>
+        <file>qml/components/FlightActionToolBar.qml</file>
+        <file>qml/components/FlightButton.qml</file>
+    </qresource>
+</RCC>

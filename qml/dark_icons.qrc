@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/dark/battery_0_bar.svg</file>
+        <file>icons/dark/battery_1_bar.svg</file>
+        <file>icons/dark/battery_2_bar.svg</file>
+        <file>icons/dark/battery_3_bar.svg</file>
+        <file>icons/dark/battery_4_bar.svg</file>
+        <file>icons/dark/battery_5_bar.svg</file>
+        <file>icons/dark/battery_6_bar.svg</file>
+        <file>icons/dark/battery_full.svg</file>
+        <file>icons/dark/compass.svg</file>
+        <file>icons/dark/firestormlogo.svg</file>
+        <file>icons/dark/px4logo.png</file>
+        <file>icons/dark/cancel.svg</file>
+        <file>icons/dark/check.svg</file>
+        <file>icons/dark/center.svg</file>
+        <file>icons/dark/airplane.svg</file>
+    </qresource>
+</RCC>
